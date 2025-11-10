@@ -1,0 +1,8 @@
+What are my public GitHub repositories?
+
+What movie theaters are playing movies in Austin Texas tonight?
+
+Build a python script that prints hello world 5 times.
+
+
+cagent run bjornhovd054/aws_agent_demo:latest
